@@ -2,6 +2,8 @@
 
 ![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/HibokyWatson/makefun-ai-boss-one-line/reward.svg)
 
+![rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/HibokyWatson/makefun-ai-boss-one-line/rank.svg)
+
 Entry for the make.fun bounty: https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637
 
 # One Line to Get Hired by an AI Boss
